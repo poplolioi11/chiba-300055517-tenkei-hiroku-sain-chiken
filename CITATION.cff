@@ -1,0 +1,44 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《天刑秘録／鎖陰治験》一冊（千葉大學附屬圖書館亥鼻分館 81869，國書 300055517） / Tenkei hiroku and Sain chiken — A Japanese medical manuscript in classical Chinese and Japanese",
+  "doi": "10.5281/zenodo.25416387",
+  "version": "0.1.0",
+  "date-released": "2026-12-19",
+  "keywords": [
+    "History of Medicine",
+    "醫學史",
+    "History of Japanese medicine",
+    "日本醫學史",
+    "History of dermatology",
+    "皮膚科史",
+    "History of gynecology",
+    "婦科史",
+    "Medical case records",
+    "醫案",
+    "Japanese manuscripts",
+    "日本寫本",
+    "Classical Chinese",
+    "漢文",
+    "Katakana",
+    "片假名",
+    "Medical terminology",
+    "醫學術語",
+    "Digital humanities",
+    "數位人文",
+    "Textual criticism",
+    "校勘學",
+    "Hanaoka Seishū",
+    "華岡青洲"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055517-tenkei-hiroku-sain-chiken",
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《天刑秘録／鎖陰治験》一冊（千葉大學附屬圖書館亥鼻分館 81869，國書 300055517） / Tenkei hiroku and Sain chiken — A Japanese medical manuscript in classical Chinese and Japanese</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25416387</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「天刑秘録／鎖陰治験」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055517">81869</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗表示暫讀，□ 表示未辨，〔 〕內為小字，｜隔開小字的右、左行。連讀版按段合欄，未增補現代句讀。 ab represents a physical column or card row. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>天刑秘録／鎖陰治験</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055517/canvas/0"/>
+<ab xml:id="c001R01" type="card" n="R01">CBUL-11129</ab>
+<ab xml:id="c001R02" type="card" n="R02">書名　天刑秘録　鎖陰治験</ab>
+<ab xml:id="c001R03" type="card" n="R03">数量　1</ab>
+<ab xml:id="c001R04" type="card" n="R04">所蔵者</ab>
+<ab xml:id="c001R05" type="card" n="R05">千葉大学附属図書館　亥鼻分館</ab>
+<ab xml:id="c001R06" type="card" n="R06">（備考）</ab>
+<ab xml:id="c001R07" type="card" n="R07">函号　81869</ab>
+<ab xml:id="c001R08" type="card" n="R08">撮影　国文学研究資料館</ab>
+<ab xml:id="c001R09" type="card" n="R09">令和 4 年度</ab>
+<ab xml:id="c001R10" type="card" n="R10">国文学研究資料館</ab>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055517/canvas/1"/>
+<ab xml:id="c002R01" type="cover" n="R01">天刑秘録</ab>
+<ab xml:id="c002R02" type="cover" n="R02">鎖陰治驗</ab>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055517/canvas/2"/>
+<ab xml:id="c003L01" type="column" n="L01">天刑秘録</ab>
+<ab xml:id="c003L02" type="column" n="L02">青洲華岡先生著</ab>
+<ab xml:id="c003L03" type="column" n="L03">夫大麻風之證上古謂之癘風或大風癩瘡是皆一症</ab>
+<ab xml:id="c003L04" type="column" n="L04">也為其病或眼赤白黑又<unclear>癜</unclear>風頑癬或身體手足麻痺</ab>
+<ab xml:id="c003L05" type="column" n="L05">不仁或發赤白黑又螺瘡手足四節眉毛脱落面部生</ab>
+<ab xml:id="c003L06" type="column" n="L06">瘡破爛鼻梁崩塌凡此症有五皮死肉死血死筋死骨</ab>
+<ab xml:id="c003L07" type="column" n="L07">死是也皮死者麻木不仁肌膚痒肉死者腐爛切之不</ab>
+<ab xml:id="c003L08" type="column" n="L08">知痛也血死者破爛膿汁流出筋死者手足屈曲或脱</ab>
+<ab xml:id="c003L09" type="column" n="L09">落目損骨死者鼻梁崩面色黑登瘡或浮腫足<gap reason="illegible"/><unclear>穿</unclear>孔</ab>
+<ab xml:id="c003L10" type="column" n="L10">或骨折眉毛脱落是乃五敗也五敗中骨死筋死之二</ab>
+<ab xml:id="c003L11" type="column" n="L11">證難治云爾</ab>
+<ab xml:id="c003L12" type="column" n="L12">藥方部</ab>
+<ab xml:id="c003L13" type="column" n="L13">治癩方鹿頭丸</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055517/canvas/3"/>
+<ab xml:id="c004R01" type="column" n="R01">鹿頭霜<hi rend="small">四戔</hi>　紅花苗霜<hi rend="small">三戔</hi>　樟脳<hi rend="small">二戔</hi>　大楓子<hi rend="small">去皮炒｜六戔</hi></ab>
+<ab xml:id="c004R02" type="column" n="R02">大黄<hi rend="small">三戔</hi></ab>
+<ab xml:id="c004R03" type="column" n="R03">右五味先研杵大楓子千下為膏入餘藥加調丸每日</ab>
+<ab xml:id="c004R04" type="column" n="R04">三五戔白飲送下</ab>
+<ab xml:id="c004R05" type="column" n="R05">下虫方</ab>
+<ab xml:id="c004R06" type="column" n="R06">雄黄<hi rend="small">二戔</hi>　硫黄　大戟<hi rend="small">各三｜戔</hi>　苦參　皂角<hi rend="small">各<unclear>一</unclear>戔</hi></ab>
+<ab xml:id="c004R07" type="column" n="R07">樗皮霜　輕粉<hi rend="small">一分｜五厘</hi></ab>
+<ab xml:id="c004R08" type="column" n="R08">右七味為末糊丸每服一戔或一戔半白湯送下</ab>
+<ab xml:id="c004R09" type="column" n="R09">神仙百中散<hi rend="small">片倉家方</hi></ab>
+<ab xml:id="c004R10" type="column" n="R10">治紫赤黑白癩瘡百發百中屢經驗如神方</ab>
+<ab xml:id="c004R11" type="column" n="R11">人參　白蛇　烏蛇　血竭　真珠<hi rend="small">各六戔</hi></ab>
+<ab xml:id="c004R12" type="column" n="R12">右為細末日用一匕加金粉二分白湯送下更吞楓子丸</ab>
+<ab xml:id="c004R13" type="column" n="R13">楓子丸　十七匕</ab>
+<ab xml:id="c004L01" type="column" n="L01">右糊丸無患子大日用三十粒兼用白丸利腸胃</ab>
+<ab xml:id="c004L02" type="column" n="L02">白丸方</ab>
+<ab xml:id="c004L03" type="column" n="L03">巴豆<hi rend="small">四匕去皮膜入乳鉢内擂如泥</hi></ab>
+<ab xml:id="c004L04" type="column" n="L04">右末糊丸作四枚濕紙包裏煨以微焦為度</ab>
+<ab xml:id="c004L05" type="column" n="L05">用法強者用四丸弱者服三丸</ab>
+<ab xml:id="c004L06" type="column" n="L06">先欲用大則斷塩二日而早晨頓服當大便屢下利若</ab>
+<ab xml:id="c004L07" type="column" n="L07">利者則宜以味噌汁及白粥冷食即止</ab>
+<ab xml:id="c004L08" type="column" n="L08">震靈丸<hi rend="small">筑前龜井家傳一号神秘丸</hi></ab>
+<ab xml:id="c004L09" type="column" n="L09">治癩疾</ab>
+<ab xml:id="c004L10" type="column" n="L10">楓子<hi rend="small">去皮五｜十戔</hi>　天石<hi rend="small">五戔</hi>　大黄　黄蘗<hi rend="small">各五｜十戔</hi>　荊芥</ab>
+<ab xml:id="c004L11" type="column" n="L11">爐耳石<hi rend="small">各三戔</hi>　礬丸<hi rend="small">燒存性</hi>　山櫻皮<hi rend="small">燒存性一戔五分</hi></ab>
+<ab xml:id="c004L12" type="column" n="L12">右八味細末為丸分作十囘一粒重一戔四分日三服</ab>
+<ab xml:id="c004L13" type="column" n="L13">三粒白湯下丸服此丸至十日則臨卧宜服金聲散</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300055517/canvas/4"/>
+<ab xml:id="c005R01" type="column" n="R01">金声散方</ab>
+<ab xml:id="c005R02" type="column" n="R02">大黄<hi rend="small">十戔</hi>　川芎<hi rend="small">八戔</hi>　蕎麦<hi rend="small">五戔</hi></ab>
+<ab xml:id="c005R03" type="column" n="R03">右細末臨卧以一戔半温酒送下次早宜下玉振丸</ab>
+<ab xml:id="c005R04" type="column" n="R04">玉振丸方</ab>
+<ab xml:id="c005R05" type="column" n="R05">白丑　木香　川芎<hi rend="small">各四戔</hi>　巴豆<hi rend="small">二分半</hi>　干姜<hi rend="small">二戔半</hi></ab>
+<ab xml:id="c005R06" type="column" n="R06">右為末薄粥糊丸梧子大第十一日臨卧以五分白湯</ab>
+<ab xml:id="c005R07" type="column" n="R07">吞下與此丸之日不可震靈丸</ab>
+<ab xml:id="c005R08" type="column" n="R08">通天再造散</ab>
+<ab xml:id="c005R09" type="column" n="R09">大黄　皂刺<hi rend="small">各十｜戔</hi>　鬱金　黑丑</ab>
+<ab xml:id="c005R10" type="column" n="R10">右四味為散每服一戔温酒送下</ab>
+<ab xml:id="c005R11" type="column" n="R11">白花蛇散</ab>
+<ab xml:id="c005R12" type="column" n="R12">白蛇　烏蛇<hi rend="small">各取淨肉｜二戔酒炙</hi>　雄黄<hi rend="small">三戔</hi>　大黄<hi rend="small">五戔</hi></ab>
+<ab xml:id="c005R13" type="column" n="R13">右四味為末</ab>
+<ab xml:id="c005L01" type="column" n="L01">又方　<hi rend="small">藝州岡田元朴傳</hi></ab>
+<ab xml:id="c005L02" type="column" n="L02">大風子<hi rend="small">二十戔</hi>　蒲黄<hi rend="small">六戔</hi>　鹿頭<hi rend="small">霜三｜戔半</hi>　片脳<hi rend="small">一戔｜半</hi></ab>
+<ab xml:id="c005L03" type="column" n="L03">烏蛇　白蛇<hi rend="small">各一戔</hi></ab>
+<ab xml:id="c005L04" type="column" n="L04">右六味各末<unclear>挫</unclear>湯服一劑四五日二戔</ab>
+<ab xml:id="c005L05" type="column" n="L05">又方　<hi rend="small">岡本卜仙傳之意安意安傳玄医秘方石原氏傳</hi></ab>
+<ab xml:id="c005L06" type="column" n="L06">金箔<hi rend="small">二戔</hi>　銀粉<hi rend="small">一戔｜半</hi>　鹿頭<hi rend="small">燒五戔</hi>白蛇<hi rend="small">一戔</hi>　烏蛇<hi rend="small">二戔</hi></ab>
+<ab xml:id="c005L07" type="column" n="L07">鹿膽<hi rend="small">七厘</hi>　樟脳<hi rend="small">燒一戔</hi></ab>
+<ab xml:id="c005L08" type="column" n="L08">右七味大風子五十戔擣為泥丸之</ab>
+<ab xml:id="c005L09" type="column" n="L09">又方　<hi rend="small">京師大杉家秘方</hi></ab>
+<ab xml:id="c005L10" type="column" n="L10">金箔<hi rend="small">二十五｜枚</hi>　烏蛇　白蛇<hi rend="small">各二两</hi>　大黄<hi rend="small">三两</hi></ab>
+<ab xml:id="c005L11" type="column" n="L11">紅花<hi rend="small">三两</hi>　大風子<hi rend="small">百六十戔去皮</hi></ab>
+<ab xml:id="c005L12" type="column" n="L12">右為末大如彈子以生酒送下一劑凡十二日三劑而</ab>
+<ab xml:id="c005L13" type="column" n="L13">奏効</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055517/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">生眉毛脱落方</ab>
+<ab xml:id="c006R02" type="column" n="R02">雷丸殻<hi rend="small">黑炒</hi>　薫虫<hi rend="small">黑霜</hi></ab>
+<ab xml:id="c006R03" type="column" n="R03">天水丸</ab>
+<ab xml:id="c006R04" type="column" n="R04">ソツヒルート<hi rend="small">二分</hi>　石蜜<hi rend="small">二戔</hi>　蕎麦</ab>
+<ab xml:id="c006R05" type="column" n="R05">右為丸</ab>
+<ab xml:id="c006R06" type="column" n="R06">又方　治麻風</ab>
+<ab xml:id="c006R07" type="column" n="R07">耳十<hi rend="small">五两</hi>　大黄<hi rend="small">五戔</hi>　雷丸<hi rend="small">四戔</hi>　苦參<hi rend="small">四戔</hi></ab>
+<ab xml:id="c006R08" type="column" n="R08">大楓子<hi rend="small">百六十戔</hi>　生々乳<hi rend="small">一戔</hi></ab>
+<ab xml:id="c006R09" type="column" n="R09">右六味糊丸每服八分或一戔</ab>
+<ab xml:id="c006R10" type="column" n="R10">城州黑田家治癩疾方</ab>
+<ab xml:id="c006R11" type="column" n="R11">大風子<hi rend="small">皮共｜二斤</hi>　麒麟血　滑石　牛膝<hi rend="small">各十｜五戔</hi>　真珠</ab>
+<ab xml:id="c006R12" type="column" n="R12"><hi rend="small">一戔｜勢州</hi>　鹿茸<hi rend="small">霜十戔</hi>　黄牛糞霜<hi rend="small">十五戔</hi></ab>
+<ab xml:id="c006R13" type="column" n="R13">右八味先能搗大風子入殘七品散藥研合如煉藥凡</ab>
+<ab xml:id="c006L01" type="column" n="L01">服此藥者毒不蔓<unclear>妊</unclear>之　黄牛糞ヲ取方アメ牛ヲ近</ab>
+<ab xml:id="c006L02" type="column" n="L02">在ニテ見附置四月ノ末ヨリ艾葉ハカリヲ喰セ五</ab>
+<ab xml:id="c006L03" type="column" n="L03">月五日ノ朝艾許ノ糞ヲ取テ黑燒トナシ入但シ人</ab>
+<ab xml:id="c006L04" type="column" n="L04">ノ虚實ヲ見合參ヲ加ヘシ</ab>
+<ab xml:id="c006L05" type="column" n="L05">又方　<hi rend="small">山城藤田方</hi></ab>
+<ab xml:id="c006L06" type="column" n="L06">大風子<hi rend="small">十四戔皮｜二十四戔</hi>牛膝　滑石<hi rend="small">各一｜戔半</hi>　麒麟血<hi rend="small">二戔</hi></ab>
+<ab xml:id="c006L07" type="column" n="L07">鹿茸<hi rend="small">七戔半</hi>　真珠<hi rend="small">伊勢五厘｜或一分</hi></ab>
+<ab xml:id="c006L08" type="column" n="L08">右為煉藥凡八十五戔與前方分量少有異同</ab>
+<ab xml:id="c006L09" type="column" n="L09">又方　<hi rend="small">道濟館藏</hi></ab>
+<ab xml:id="c006L10" type="column" n="L10">大風子<hi rend="small">一斤｜去殻殼</hi>　星進<hi rend="small">二戔</hi>　石膏　木香<hi rend="small">各一戔</hi></ab>
+<ab xml:id="c006L11" type="column" n="L11">露蜂房霜<hi rend="small">一戔</hi>　鹿茸<hi rend="small">二戔｜少熱</hi></ab>
+<ab xml:id="c006L12" type="column" n="L12">右杵大楓子内諸藥再杵為末以白飲味噌汁服凡一</ab>
+<ab xml:id="c006L13" type="column" n="L13">劑之藥以二七日服盡至七八劑病過半愈者唯當春</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055517/canvas/6"/>
+<ab xml:id="c007R01" type="column" n="R01">秋二分與一劑令服之若服之气上逆劇者服後方</ab>
+<ab xml:id="c007R02" type="column" n="R02">當歸　川芎　芍藥　荊芥　大黄　防風</ab>
+<ab xml:id="c007R03" type="column" n="R03">右水煎服一日一貼夜亦服一貼</ab>
+<ab xml:id="c007R04" type="column" n="R04">青洲華岡先生常所用方二箔楓子丸又補天丸</ab>
+<ab xml:id="c007R05" type="column" n="R05">金箔<hi rend="small">二十枚｜日六戔</hi>　銀箔<hi rend="small">六戔</hi>鹿頭<hi rend="small">九戔</hi>　白蛇<hi rend="small">八戔</hi></ab>
+<ab xml:id="c007R06" type="column" n="R06">大黄　烏蛇<hi rend="small">各八｜戔</hi>　真珠<hi rend="small">四戔｜尾州</hi>　片脳<hi rend="small">一戔</hi></ab>
+<ab xml:id="c007R07" type="column" n="R07">大楓子<hi rend="small">百六戔去皮</hi></ab>
+<ab xml:id="c007R08" type="column" n="R08">右為丸大如無患子以清酒送下凡十二日而盡劑共</ab>
+<ab xml:id="c007R09" type="column" n="R09">明朝以温酒再服五戔各用三劑而後見効服止茄子</ab>
+<ab xml:id="c007R10" type="column" n="R10">木散<hi rend="small">三戔</hi>若服前方後上逆劇者再用荊防通明湯</ab>
+<ab xml:id="c007R11" type="column" n="R11">天刑秘録大尾</ab>
+<ab xml:id="c007L01" type="column" n="L01">鎖陰治法記</ab>
+<ab xml:id="c007L02" type="column" n="L02">阿州德嶋ノ商某一女子ヲ伴シテ遥ニ我青洲先生</ab>
+<ab xml:id="c007L03" type="column" n="L03">ニ來テ治ヲ請フ歳十七容貌招ト恵ナキモノヽ如</ab>
+<ab xml:id="c007L04" type="column" n="L04">シ竊ニ之ヲ議スルニ決メ下部ノ病患ナラント女</ab>
+<ab xml:id="c007L05" type="column" n="L05">リアリテ先生席ヲ避テ診スルニ果メ鎖陰ナリ患</ab>
+<ab xml:id="c007L06" type="column" n="L06">者<unclear>本</unclear>邊<unclear>ノ</unclear>門生ニ語テ曰ク凡ソ鎖陰ニ三ツアリ産</ab>
+<ab xml:id="c007L07" type="column" n="L07">損陰内破裂ノ其侭愈合テ鎖陰状ヲナスモノ一也</ab>
+<ab xml:id="c007L08" type="column" n="L08">或ハ黴毒腟内ニ發シ愈肉生着シテ狹窄スルモノ</ab>
+<ab xml:id="c007L09" type="column" n="L09">共三ニシテ真ノ鎖陰ナリ以上拳ル處ノモノ何レ</ab>
+<ab xml:id="c007L10" type="column" n="L10">モ種々工夫ヲ設ケテ術ヲ施シ今ニ至ルマテ其幾</ab>
+<ab xml:id="c007L11" type="column" n="L11">人ナルヲ知ラス皆全愈メ多ハ生産ニ妨害ナキニ</ab>
+<ab xml:id="c007L12" type="column" n="L12">至レリ從今其障膜ヲ切開スルトテモ其腔實ヲ容</ab>
+<ab xml:id="c007L13" type="column" n="L13">裕ナラシムルノ術ニ疎ナレハ其受<unclear>胎</unclear>ノ<unclear>害</unclear>ナキモ</ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055517/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">其分娩ニ妨アレハ此術敢テ苟且ニ<unclear>口</unclear>授筆傳スル</ab>
+<ab xml:id="c008R02" type="column" n="R02">ヲ不能親炙ノ子血リ心ヲ用ヒ其妙機ヲ察スヘキ</ab>
+<ab xml:id="c008R03" type="column" n="R03">ヲナリ況ヤ此婦ハ所謂生來ノモノニ〆向來曾テ</ab>
+<ab xml:id="c008R04" type="column" n="R04">療治セシ者ニ比スレハ其堅牢狹隘實ニ難治ノ症</ab>
+<ab xml:id="c008R05" type="column" n="R05">ナリ余今<unclear>譬</unclear>ヲ設テ子カ輩ニ其状ヲ喩ントテ一ツ</ab>
+<ab xml:id="c008R06" type="column" n="R06">ノ磁盃ヲ取テ宛モ之ヲ陰内ニ容ルカ如シ陰具ハ</ab>
+<ab xml:id="c008R07" type="column" n="R07">其在スト雖モ深サ二寸許リニ〆内ニ軟膜ノ障碍</ab>
+<ab xml:id="c008R08" type="column" n="R08"><gap reason="illegible"/>レ<unclear>ト</unclear><gap reason="illegible"/>テ經血通スルニ由ナリ加之精械アラサ</ab>
+<ab xml:id="c008R09" type="column" n="R09">ルカ為ニ之ヲ探ルニ絶テ臭気ナシ何レニ彼ノ膜</ab>
+<ab xml:id="c008R10" type="column" n="R10">ヲ鑽破開通シ子宫ヲ露ハサスンハアルヘカラス</ab>
+<ab xml:id="c008R11" type="column" n="R11">然トイヘモ上ハ尿道ニ附近シ下ハ直腸ニ隣接ス</ab>
+<ab xml:id="c008R12" type="column" n="R12">ルヲ以テ小披鍼ノ如キモ容易ニ使用ノ地ナシ此</ab>
+<ab xml:id="c008R13" type="column" n="R13">治忽卒ニ施シ難シトテ二三日ヲヘテ早ニ麻沸散</ab>
+<ab xml:id="c008L01" type="column" n="L01">ヲ服セシメ午後瞑眩ノ熟至スルヲ候テ其治療ニ</ab>
+<ab xml:id="c008L02" type="column" n="L02">臨ムノ際門生ヲ〆各之ヲ探ラシムルニ貪睛ヤウ</ab>
+<ab xml:id="c008L03" type="column" n="L03">ヤリ入裏ル位ナリ先生先ツ尿道ヘ導水管ヲ挿入</ab>
+<ab xml:id="c008L04" type="column" n="L04">シテ派尿ヲ洩出セシメテ陰内ヲ指索スルトイヘ</ab>
+<ab xml:id="c008L05" type="column" n="L05">モ其宫口殆ト浮カタク細探詳索數刻ノ后初テ其</ab>
+<ab xml:id="c008L06" type="column" n="L06">的處<unclear>ヲ</unclear>得テ食指ニ三稜針ヲソヘテ刺シケレ𪜈竹</ab>
+<ab xml:id="c008L07" type="column" n="L07">シ血水出ルマテニテ指ヲ離セハ又其鍼處細索シ</ab>
+<ab xml:id="c008L08" type="column" n="L08">難ク是ニ於テ先生沈案良久ク頃ニ一計ヲ發シ急</ab>
+<ab xml:id="c008L09" type="column" n="L09">ニ鼈甲ノ脹質ヲ取寄セ長サ二寸位ニ切ラセ夫ヲ</ab>
+<ab xml:id="c008L10" type="column" n="L10">陰内ヘ押シ入シミルニ孔内開豁ニ〆軟膜ノ織状</ab>
+<ab xml:id="c008L11" type="column" n="L11">宫口ノ針処脹質中ヨリ分明ニ窺ハル是ハ大ニ面</ab>
+<ab xml:id="c008L12" type="column" n="L12">白シトテ先キニ刺シタル創口ヲ鋏前刀ニテ四方</ab>
+<ab xml:id="c008L13" type="column" n="L13">ヘ切リ穿チテ彼ノ脹質ヲ拔キ去リ切口<gap reason="illegible"/>食中ノ</ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055517/canvas/8"/>
+<ab xml:id="c009R01" type="column" n="R01">二指ヲ入テ兩方ヘムリ〱ト引割キ<gap reason="illegible"/><unclear>ケ</unclear>ハ其声傍</ab>
+<ab xml:id="c009R02" type="column" n="R02">ニ聞ユ孔モ次第ニ豁大ニナリ三指モ猶出入ノ寛</ab>
+<ab xml:id="c009R03" type="column" n="R03">ヲ得タリ先生笑テ曰ク是ニテ先ツ婦ノ列ニ入レ</ab>
+<ab xml:id="c009R04" type="column" n="R04">リト傍觀ノ門生其治術ノ豪雄臨機ノ妙答ニ感服</ab>
+<ab xml:id="c009R05" type="column" n="R05">セサル者ナシ次テ門人ヲシテ紫雲加金蜜陀蛇退</ab>
+<ab xml:id="c009R06" type="column" n="R06">皮膏ヲ軟綿ニ攤シ陰内ヘ押シ入ル其上ニ枕軟</ab>
+<ab xml:id="c009R07" type="column" n="R07">紙ヲ置キ木綿ニテ男子ノ犢鼻褌ノ如ク縛縛シ乃</ab>
+<ab xml:id="c009R08" type="column" n="R08">チ<unclear>畢</unclear>ヌ次早ヨリ經血稍來メ少シ腫気抔モ來リ痛</ab>
+<ab xml:id="c009R09" type="column" n="R09">モ覺ヘシカモ推テ大紙條梅指ノ如キニ軟膏ヲ盡</ab>
+<ab xml:id="c009R10" type="column" n="R10">シ挿入スルヲ十數日ニ及テ已ニ時愈ノ徴アリ婦</ab>
+<ab xml:id="c009R11" type="column" n="R11">人別ニ奇恙アリ左ノ單蹊横骨ノ下陰内ノ分ニ於</ab>
+<ab xml:id="c009R12" type="column" n="R12">テ瘤ヲ生シ此ヲ按スレハ上下ヘ轉移ス再ヒ麻沸</ab>
+<ab xml:id="c009R13" type="column" n="R13">散ヲ与ヘ瞑眩ニ乘メ衣被ヲ撥開シ瘤ヲ固擦シ推</ab>
+<ab xml:id="c009L01" type="column" n="L01">蕩轉踰シテ下方ニ向ハシメ其散冲囘轉ノ治術ニ</ab>
+<ab xml:id="c009L02" type="column" n="L02">便ナラサルカ為ニ瘤ノ上辺ニ於テ線針ヲ以テ内</ab>
+<ab xml:id="c009L03" type="column" n="L03">ヨリ外ニヨリ内ヘニ襲ニ刺透シ絲ヲ以テ緊繫シ</ab>
+<ab xml:id="c009L04" type="column" n="L04">テ放従セサラシメ快刀<hi rend="small">フロン｜メス</hi>ヲ以テ其下辺ノ正中</ab>
+<ab xml:id="c009L05" type="column" n="L05">ヲ切透スルニ随テ瘤ノ外膜離然ト〆見ハル殆ト</ab>
+<ab xml:id="c009L06" type="column" n="L06">鷄卵<unclear>ノ</unclear>如シ尚<hi rend="small">ナヲ</hi>其外膜ヲ破ラサラシヲ要メ意ヲ</ab>
+<ab xml:id="c009L07" type="column" n="L07">加テ仔細ニ刀ヲスヽメ創ヲ開クヲ一寸余ニ〆指頭</ab>
+<ab xml:id="c009L08" type="column" n="L08">ヲ入レ輕々ニ他ノ襲着セル筋膜ノ如キ者ヲ捻切</ab>
+<ab xml:id="c009L09" type="column" n="L09">扯離メ先キニ緊繫セシ処ニ達シ一モ縫接スルモ</ab>
+<ab xml:id="c009L10" type="column" n="L10">ノナキニ當テ瘤ヲ創外エ及出シ其根底ノ処ヲ又</ab>
+<ab xml:id="c009L11" type="column" n="L11">線針ニテ刺透緊括シ快刀ヲ以テ其括際ヲ切斷シ</ab>
+<ab xml:id="c009L12" type="column" n="L12"><hi rend="small">此際輕重緩急手術ノ妙機敢テ｜筆舌ノヨクツクス処ニアラス</hi>　温酎ヲ以テ創ノ内外ヲ洗</ab>
+<ab xml:id="c009L13" type="column" n="L13">滌シ縫接スルヲ四針鷄卵無右異ヲ<unclear>塗</unclear>リ枕綿ヲ敷</ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300055517/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01">キ綱縛前ノ如シ<hi rend="small">瘤核雞子ノ大サ外状筋膜ニテ織リ成セルモノ｜如ク此ヲ割クニ灰色ニ〆軟肉<gap reason="illegible"/>聚簇セルカ如</hi></ab>
+<ab xml:id="c010R02" type="column" n="R02"><hi rend="small">ク更ニ血絡ノ相續フナリノ喎角ノ如キモノ尖カトシテ｜彼此ニ附在云</hi>嗚呼青洲先生</ab>
+<ab xml:id="c010R03" type="column" n="R03">ニアラスンハ誰カ能ク此術ヲ施スモノアランヤ</ab>
+<ab xml:id="c010R04" type="column" n="R04">余輩感悟ニ堪ヘス聊カ其十一ヲ記〆以テ後考ニ</ab>
+<ab xml:id="c010R05" type="column" n="R05">備フ于時文政七甲申八月既望</ab>
+<ab xml:id="c010R06" type="column" n="R06">伊豫　岩井克資文</ab>
+<ab xml:id="c010R07" type="column" n="R07">美濃　後藤過希玄</ab>
+<ab xml:id="c010R08" type="column" n="R08">鎖陰治法終</ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300055517/canvas/10"/></div></body></text></TEI>
