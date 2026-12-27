@@ -1,0 +1,32 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25416571",
+  "concept_doi": "10.5281/zenodo.25416386",
+  "base_archive_sha256": "fcecdd9ca39c35655415558bda12f14fc2ad431a5b184bbea1678f3a712e4132",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 8,
+      "unit": "008L05",
+      "start": 2,
+      "end": 3,
+      "before": "宫",
+      "after": "宮",
+      "decision": "採用",
+      "reason": "兩口之間為左下斜接，非上下分離。",
+      "source_image_sha256": "84cbf14723a859774db7c1f6d5b3dc7aa366f84b66a1885af376cc19e71508a2",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055517/v4/CBUL/CBUL-11129/CBUL-11129-00007.tif/full/3000,/0/default.jpg",
+      "bbox_xyxy": [
+        1160,
+        363,
+        1237,
+        1833
+      ],
+      "bbox_image_sha256": "84cbf14723a859774db7c1f6d5b3dc7aa366f84b66a1885af376cc19e71508a2"
+    }
+  ]
+}
